@@ -1,4 +1,6 @@
-# GopherLua: VM and compiler for Lua in Go.
+# GopherLua (`.ac` fork): VM and compiler for Lua in Go.
+
+Maintained fork of [`github.com/yuin/gopher-lua`](https://github.com/yuin/gopher-lua) published under module path `github.com/allwefantasy/gopher-lua.ac` for Auto-Coder.
 
 [![PkgGoDev](https://pkg.go.dev/badge/github.com/yuin/gopher-lua.svg)](https://pkg.go.dev/github.com/yuin/gopher-lua) [![test](https://github.com/yuin/gopher-lua/workflows/test/badge.svg?branch=master&event=push)](https://github.com/yuin/gopher-lua/actions?query=workflow:test) [![Coverage Status](https://coveralls.io/repos/github/yuin/gopher-lua/badge.svg?branch=master)](https://coveralls.io/github/yuin/gopher-lua)
 
@@ -42,7 +44,7 @@ There are some benchmarks on the [wiki page](https://github.com/yuin/gopher-lua/
 ## Installation
 
 ```bash
-$ go get github.com/yuin/gopher-lua
+$ go get github.com/allwefantasy/gopher-lua.ac
 ```
 
 ## Usage
@@ -56,7 +58,7 @@ Import a package.
 
 ```go
 import (
-    "github.com/yuin/gopher-lua"
+    "github.com/allwefantasy/gopher-lua.ac"
 )
 ```
 
@@ -308,7 +310,7 @@ mymodule.go
 package mymodule
 
 import (
-    "github.com/yuin/gopher-lua"
+    "github.com/allwefantasy/gopher-lua.ac"
 )
 
 func Loader(L *lua.LState) int {
@@ -338,7 +340,7 @@ package main
 
 import (
     "./mymodule"
-    "github.com/yuin/gopher-lua"
+    "github.com/allwefantasy/gopher-lua.ac"
 )
 
 func main() {
@@ -784,7 +786,7 @@ func main() {
 Lua has an interpreter called `lua` . GopherLua has an interpreter called `glua` .
 
 ```bash
-go get github.com/yuin/gopher-lua/cmd/glua
+go get github.com/allwefantasy/gopher-lua.ac/cmd/glua
 ```
 
 `glua` has same options as `lua` .
